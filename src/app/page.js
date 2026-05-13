@@ -1,65 +1,94 @@
-import Image from "next/image";
-
 export default function Home() {
   return (
-    <div className="flex flex-col flex-1 items-center justify-center bg-zinc-50 font-sans dark:bg-black">
-      <main className="flex flex-1 w-full max-w-3xl flex-col items-center justify-between py-32 px-16 bg-white dark:bg-black sm:items-start">
-        <Image
-          className="dark:invert"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={100}
-          height={20}
-          priority
-        />
-        <div className="flex flex-col items-center gap-6 text-center sm:items-start sm:text-left">
-          <h1 className="max-w-xs text-3xl font-semibold leading-10 tracking-tight text-black dark:text-zinc-50">
-            To get started, edit the page.js file.
-          </h1>
-          <p className="max-w-md text-lg leading-8 text-zinc-600 dark:text-zinc-400">
-            Looking for a starting point or more instructions? Head over to{" "}
-            <a
-              href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Templates
-            </a>{" "}
-            or the{" "}
-            <a
-              href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Learning
-            </a>{" "}
-            center.
-          </p>
+    <main className="min-h-screen bg-black text-white">
+      
+      {/* Navbar */}
+      <nav className="flex items-center justify-between px-8 py-6 border-b border-gray-800">
+        <h1 className="text-3xl font-bold text-cyan-400">
+          IconsBase AI
+        </h1>
+
+        <button className="bg-cyan-500 px-5 py-2 rounded-lg hover:bg-cyan-600 transition">
+          Apply Now
+        </button>
+      </nav>
+
+      {/* Hero Section */}
+      <section className="px-8 py-24 text-center">
+        <h1 className="text-6xl font-bold leading-tight mb-6">
+          Become an <br />
+          <span className="text-cyan-400">
+            AI Marketing Expert
+          </span>
+        </h1>
+
+        <p className="text-gray-400 max-w-2xl mx-auto text-lg mb-10">
+          Learn AI tools, digital marketing, live projects,
+          and placement-focused skills.
+        </p>
+
+        <div className="flex justify-center gap-5">
+          <button className="bg-cyan-500 px-8 py-4 rounded-xl hover:bg-cyan-600 transition">
+            Start Learning
+          </button>
+
+          <button className="border border-gray-700 px-8 py-4 rounded-xl hover:bg-gray-900 transition">
+            Explore Courses
+          </button>
         </div>
-        <div className="flex flex-col gap-4 text-base font-medium sm:flex-row">
-          <a
-            className="flex h-12 w-full items-center justify-center gap-2 rounded-full bg-foreground px-5 text-background transition-colors hover:bg-[#383838] dark:hover:bg-[#ccc] md:w-[158px]"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className="dark:invert"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={16}
-              height={16}
-            />
-            Deploy Now
-          </a>
-          <a
-            className="flex h-12 w-full items-center justify-center rounded-full border border-solid border-black/[.08] px-5 transition-colors hover:border-transparent hover:bg-black/[.04] dark:border-white/[.145] dark:hover:bg-[#1a1a1a] md:w-[158px]"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Documentation
-          </a>
+      </section>
+
+      {/* Features */}
+      <section className="px-8 py-20 bg-gray-950">
+        <h2 className="text-4xl font-bold text-center mb-14">
+          Why Choose Us
+        </h2>
+
+        <div className="grid md:grid-cols-3 gap-8 max-w-6xl mx-auto">
+          
+          <div className="bg-black border border-gray-800 rounded-2xl p-8">
+            <h3 className="text-2xl font-semibold mb-4 text-cyan-400">
+              AI Tools
+            </h3>
+
+            <p className="text-gray-400">
+              Learn ChatGPT, Canva AI, automation tools,
+              and AI content creation.
+            </p>
+          </div>
+
+          <div className="bg-black border border-gray-800 rounded-2xl p-8">
+            <h3 className="text-2xl font-semibold mb-4 text-cyan-400">
+              Live Projects
+            </h3>
+
+            <p className="text-gray-400">
+              Work on real campaigns and build an
+              industry-ready portfolio.
+            </p>
+          </div>
+
+          <div className="bg-black border border-gray-800 rounded-2xl p-8">
+            <h3 className="text-2xl font-semibold mb-4 text-cyan-400">
+              Placements
+            </h3>
+
+            <p className="text-gray-400">
+              Get career guidance, internships,
+              and placement support.
+            </p>
+          </div>
+
         </div>
-      </main>
-    </div>
+      </section>
+
+      {/* Footer */}
+      <footer className="text-center py-10 border-t border-gray-800">
+        <p className="text-gray-500">
+          © 2026 IconsBase AI. All rights reserved.
+        </p>
+      </footer>
+
+    </main>
   );
 }
